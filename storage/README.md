@@ -1,3 +1,3 @@
 # Storage Overview System
 
-A storage management system for tracking current inventory, outgoing items, and each item's location history.
+A storage management system for tracking current inventory, outgoing items, each item's location history, and location inside the storage.
